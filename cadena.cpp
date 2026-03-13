@@ -1,3 +1,7 @@
+// Alejandro Sandoval Vega
+// id : 006325910
+// Ing. Tecnologias de la informacion
+
 /* estructura(clase) string*/
 #include <iostream>
 #include <string>
